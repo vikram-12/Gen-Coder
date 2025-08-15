@@ -1,0 +1,69 @@
+<div
+  class="min-h-screen flex sm:flex-row flex-col justify-center items-start p-6 bg-gray-50 gap-6"
+>
+  <!-- Search Section -->
+  <div class="w-96 p-6 bg-white rounded shadow">
+    <h2 class="text-2xl font-bold mb-4 text-center">
+      AI Code {{ mode === "explain" ? "Explainer" : "Generator" }}
+    </h2>
+
+    <div class="flex justify-center gap-6 mb-4">
+      <label>
+        <input type="radio" name="mode" [(ngModel)]="mode" value="explain" />
+        Explain Code
+      </label>
+      <label>
+        <input type="radio" name="mode" [(ngModel)]="mode" value="generate" />
+        Generate Code
+      </label>
+    </div>
+
+    <div class="flex justify-center mb-4">
+      <select [(ngModel)]="language" class="p-2 border rounded">
+        <option *ngFor="let lang of languages" [value]="lang">
+          {{ lang | titlecase }}
+        </option>
+      </select>
+    </div>
+
+    <textarea
+      [(ngModel)]="inputText"
+      rows="4"
+      class="w-full p-2 border mb-4 rounded"
+      placeholder="Code or description..."
+    ></textarea>
+
+    <div class="flex justify-center gap-4">
+      <button
+        (click)="submit()"
+        [disabled]="loading"
+        class="px-4 py-2 bg-blue-500 text-white rounded"
+      >
+        {{ loading ? "Processing..." : "Submit" }}
+      </button>
+    </div>
+  </div>
+  <!-- Output Section -->
+  <div
+    *ngIf="responseText"
+    class="flex-1 max-w-3xl p-4 bg-white rounded shadow overflow-auto"
+  >
+    <div>
+      <button
+        (click)="copyToClipboard()"
+        [disabled]="!responseText"
+        class="px-4 py-2 bg-gray-300 rounded"
+      >
+        📋 Copy
+      </button>
+    </div>
+    <markdown
+      [data]="this.responseText"
+      commandLine
+      lineHighlight
+      [line]="'6, 10-16'"
+      [lineOffset]="5"
+    >
+    </markdown>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div *ngIf="history.length" class="mt-8">
+  <p class="font-bold text-2xl">History</p>
+  <div *ngFor="let h of history" class="border my-2 p-2">
+    <div class="text-xs text-gray-500">
+      {{ h.timestamp | date : "short" }} – {{ h.mode }} – {{ h.language }}
+    </div>
+    <div><strong>Prompt:</strong><br />{{ h.prompt }}</div>
+    <div>
+      <strong>Response:</strong>
+      <markdown
+        [data]="h.response"
+        commandLine
+        lineHighlight
+        [line]="'6, 10-16'"
+        [lineOffset]="5"
+        [filterOutput]="'(out)'"
+      >
+      </markdown>
+    </div>
+  </div>
+</div>

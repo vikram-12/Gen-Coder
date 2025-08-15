@@ -1,27 +1,15 @@
-# GenCoder
+# Gen Coder
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.14.
+## Gen Coder – AI-Powered Code Generator & Explainer
 
-## Development server
+CodeAI is a web-based tool that leverages Generative AI to help developers **generate, explain, and format code instantly**.  
+Built with **Angular** and integrated with **Gemini AI**, it allows you to:
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Generate code snippets in multiple languages (JavaScript, TypeScript, Python, C++, etc.)
+- Get clear explanations for any code block
+- Automatically apply syntax highlighting using **Prism.js**
+- Render AI responses in **Markdown** for a clean, GitHub-like reading experience
+- Search and retrieve specific code examples easily
+- Responsive, ChatGPT-style interface for smooth interaction
 
-## Code scaffolding
-
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
-
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Whether you’re **learning to code**, **debugging a problem**, or **building projects faster**, CodeAI saves time and provides instant AI-powered insights right in your browser.

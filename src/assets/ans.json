@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```javascript\nfunction add(a, b) {\n  return a + b;\n}\n\n// Example usage:\nlet sum = add(5, 3);\nconsole.log(sum); // Output: 8\n\nlet sum2 = add(10, -2);\nconsole.log(sum2); // Output: 8\n```\n\n**Explanation:**\n\n*   **`function add(a, b)`:**  This defines a function named `add` that takes two parameters, `a` and `b`, which are expected to be numbers.\n*   **`return a + b;`:** This line performs the addition of the two input numbers `a` and `b` and returns the result.\n\n**Alternative (using arrow function - more concise):**\n\n```javascript\nconst add = (a, b) => a + b;\n\n// Example usage:\nlet sum = add(5, 3);\nconsole.log(sum); // Output: 8\n```\n\nThis does the same thing but uses a more modern syntax using an arrow function.  The `=>` is shorthand for defining a function that simply returns the result of the expression on the right-hand side.\n\nBoth versions provide a basic function to add two numbers in JavaScript.  Choose the version that best suits your coding style and project requirements.\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "avgLogprobs": -0.17189827498856125
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 286,
+    "totalTokenCount": 299,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 286
+      }
+    ]
+  },
+  "modelVersion": "gemini-2.0-flash",
+  "responseId": "Jo58aOJZrpqe-A-4lu-RDg"
+}
