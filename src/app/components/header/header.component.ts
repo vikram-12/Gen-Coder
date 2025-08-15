@@ -8,7 +8,7 @@ import { Router } from '@angular/router';
 })
 export class HeaderComponent {
   constructor(private route: Router) {}
-  routeTo() {
-    this.route.navigateByUrl('/history');
+  routeTo(url: any) {
+    this.route.navigateByUrl(url);
   }
 }

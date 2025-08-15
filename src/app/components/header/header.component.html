@@ -1,7 +1,9 @@
 <div class="flex justify-between items-center p-5">
-  <div class="text-2xl font-semibold cursor-pointer">Gen Coder</div>
+  <div (click)="routeTo('/')" class="text-2xl font-semibold cursor-pointer">
+    Gen Coder
+  </div>
   <div class="flex items-center justify-between gap-4 font-semibold">
-    <div (click)="routeTo()" class="cursor-pointer">History</div>
+    <div (click)="routeTo('/history')" class="cursor-pointer">History</div>
     <div class="cursor-pointer">Login</div>
   </div>
 </div>
